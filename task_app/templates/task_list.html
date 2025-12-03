@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        td,tr,th{
+            border: 1px solid black;
+            padding: 10px;
+        }
+    </style>
+    <h1 style="text-align: center;">TASK LIST</h1>
+
+    <table style="width: 70%;border-collapse: collapse;height: 150px;margin-left: auto;margin-right: auto;">
+        <th>TASK NAME</th>
+        <th>PRIORITY</th>
+        <th>CREATED_DATE</th>
+        <th>IS_COMPLETED</th>
+        {% for t in tasks %}
+        <tr style="text-align: center;">
+            <td>{{t.task_name}}</td>
+            <td>{{t.priority}}</td>
+            <td>{{t.created_date}}</td>
+            <td>{{t.is_completed}}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>
+</body>
+</html>
